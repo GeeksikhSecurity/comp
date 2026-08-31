@@ -8,10 +8,10 @@
     "@comp/app": "workspace:*",
     "@slack/bolt": "^3.22.0",
     "@slack/web-api": "^7.8.0",
-    "ai": "^4.3.16",
+    "ai": "^7.0.85",
     "jsonwebtoken": "^9.0.2",
     "node-fetch": "^2.6.7",
-    "sharp": "^0.34.2",
+    "sharp": "^0.35.4",
     "stoppable": "^1.1.0",
     "zod": "3.25.67"
   },
